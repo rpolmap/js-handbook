@@ -1,24 +1,29 @@
 <!DOCTYPE html>
 <html lang="en-US">
-  <head>
-    <meta charset=utf-8>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>JS Handbook</title>
-    <link rel="stylesheet" href="style.css">
-  </head>
-  <body>
-    <h1>JS Handbook</h1>
-    <h2>Fundamentals</h2>
-    <p>JavaScript, just like most other coding languages has a distinct syntax and control-flow commands. Using JavaScript in combination with HTML and CSS requires the following comamnd:</p>
-    <figure class="listing">
-        <pre><code class="language-html">&lt;script src="name.js" defer&gt;&lt;/script&gt;</code></pre>
-    </figure>
-    <p>Replace "name.js" by the actual name of the JS-File.</p>
-    <h3>Variables</h3>
-    <p>In JavaScript there are 2 major types of variables. "const" defines a variable that cannot be reassigned later in the code, while "let" defines a variable that can be reassigned. The simplest way to define a variable is by writing either "const" or "let" followed by the variable name + "=" and the content of the variable in qutation marks.</p>
-    <p>For example a code assigning the variable "name" as "Tom", that cannot be reassigned would look like this:</p>
-    <figure class="listing">
-        <pre><code class="language-js">const name = Tom</code></pre>
-    </figure>
+        <head>
+        <meta charset=utf-8>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>JS Handbook</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <h1>JS Handbook</h1>
+        <h2>Fundamentals</h2>
+        <p>JavaScript, just like most other coding languages has a distinct syntax and control-flow commands. Using JavaScript in combination with HTML and CSS requires the following comamnd:</p>
+        <figure class="listing">
+            <pre><code class="language-html">&lt;script src="name.js" defer&gt;&lt;/script&gt;</code></pre>
+        </figure>
+        <p>Replace "name.js" by the actual name of the JS-File.</p>
+        <h3>Variables</h3>
+        <p>In JavaScript there are 2 major types of variables. "const" defines a variable that cannot be reassigned later in the code, while "let" defines a variable that can be reassigned. The simplest way to define a variable is by writing either "const" or "let" followed by the variable name + "=" and the content of the variable in qutation marks.</p>
+        <p>For example a code assigning the variable "name" as "Tom", that cannot be reassigned would look like this:</p>
+        <figure class="listing">
+            <pre><code class="language-js">const name = Tom</code></pre>
+        </figure>
+        <p>To include this variable inside a HTML paragraph you need to use "&lt;span id="name"&gt;&lt;/span&gt;" where the variable is supposed to be placed. Using this will only tell the programm that it should use the HTML ID called "name" and not the JS variable "name", so you need an additional line to define the ID "name" as the variable "name". This would look like this:</p>
+        <figure class="listing">
+            <pre><code class="language-js">document.getElementById("name").textContent = name</code></pre>
+        </figure>
+        <p>"document.getElementById" tells the computer to open the Document (the HTML file) and grab the following ID. The ID in this case is "name" written in brackets. With ".textContent = name" the content of the ID "name" gets replaced by the variable "name". The output of this code:</p>
     </body>
 </html>
